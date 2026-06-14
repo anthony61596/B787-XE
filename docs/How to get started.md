@@ -16,9 +16,6 @@ If you already cloned this GitHub repo, just check if the file (you want to edit
 #### 3.1 Add an Inop. Page
 If you want to add a new page to, for example, the MFD, you'll have to design that page as a SVG to be able to use it and animate it and change values via JavaScript. Have a look at the official or our files to get an better understanding.
 
-### 4. Use the WebUI dev kit
-This allows you to see JavaSript console logs and reload js, html and css files while MSFS is running. https://github.com/dga711/msfs-webui-devkit
-
 ### 5. Check the official documentation
 The most important part of the documentation is the variable list. Most of the simulator vars are listed. You most probably have to use them.
 
